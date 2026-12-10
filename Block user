@@ -1,7 +1,7 @@
 {
   "block_enabled": true,
   "blocked_devices": [
-    "DEVICE_ID_001",
+    "LR-7C32EF9941B095FE32485D5B",
     "DEVICE_ID_002"
   ]
 }
