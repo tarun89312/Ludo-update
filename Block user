@@ -1,0 +1,7 @@
+{
+  "block_enabled": true,
+  "blocked_devices": [
+    "DEVICE_ID_001",
+    "DEVICE_ID_002"
+  ]
+}
