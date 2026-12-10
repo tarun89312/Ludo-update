@@ -1,0 +1,12 @@
+{
+  "owner_panel": true,
+  "authorized_devices": [
+    "NORMAL_ID_001",
+    "NORMAL_ID_002"
+  ],
+  "vip_devices": [
+    "VIP_ID_001",
+    "VIP_ID_002",
+    "VIP_ID_003"
+  ]
+}
