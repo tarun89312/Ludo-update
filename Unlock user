@@ -1,5 +1,5 @@
 {
-  "owner_panel": false,
+  "owner_panel": true,
   "authorized_devices": [
     "NORMAL_ID_001",
     "NORMAL_ID_002"
